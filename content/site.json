@@ -18,11 +18,12 @@
   "secretariat_address": "Vicolo Due Mori 5/a, 37121 Verona",
   "email": "cralunicreditvr@gmail.com",
   "phone": "045 2237196",
-  "hero_photo": "",
+  "hero_photo": "media/circolo-team-2025.jpg",
   "school_photo": "",
   "sport_title": "Uno sport per ogni età.",
   "sport_intro": "Nelle bocce ogni tiro conta: controllo del gesto, lettura del campo, precisione e strategia. È una disciplina che si può conoscere da principianti e coltivare a livello agonistico.",
   "adult_title": "Per gli adulti",
   "adult_description": "Allenamenti, pratica sportiva e partecipazione alle attività sociali e agonistiche del Circolo. Un'occasione per migliorare la tecnica, misurarsi sul campo e condividere la passione per le bocce.",
-  "adult_photo": ""
+  "adult_photo": "media/circolo-adults-2025.jpg",
+  "tocati_photo": "media/circolo-tocati-2025.jpg"
 }
