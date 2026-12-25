@@ -1,0 +1,13 @@
+title: Bocciofila Polisportiva UniCredit Verona
+description: Notizie e attività della Bocciofila UniCredit Verona
+baseurl: "/bocciofila-verona"
+permalink: /novita/:year/:month/:day/:title/
+markdown: kramdown
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+exclude:
+  - README.md
