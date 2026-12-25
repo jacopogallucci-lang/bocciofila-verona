@@ -80,3 +80,36 @@ content:
       - name: phone
         label: Telefono segreteria
         type: string
+
+  - name: novita
+    label: Novità e circolari
+    type: collection
+    path: _posts
+    filename: '{year}-{month}-{day}-{primary}.md'
+    create:
+      label: Pubblica una novità
+    view:
+      fields: [title, category]
+      default:
+        sort: date
+        order: desc
+    fields:
+      - name: title
+        label: Titolo
+        type: string
+        required: true
+      - name: category
+        label: Tipologia
+        type: select
+        options:
+          values: [Notizia, Circolare, Evento, Risultati]
+      - name: description
+        label: Breve riassunto (anteprima in homepage)
+        type: text
+      - name: published
+        label: Pubblicata
+        type: boolean
+        default: true
+      - name: body
+        label: Testo completo
+        type: rich-text
