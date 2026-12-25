@@ -52,6 +52,23 @@ content:
       - name: about_paragraph2
         label: Chi siamo - secondo paragrafo
         type: text
+      - name: sport_title
+        label: Lo sport - titolo
+        type: string
+      - name: sport_intro
+        label: Lo sport - descrizione
+        type: text
+      - name: adult_title
+        label: Attività adulti - titolo
+        type: string
+      - name: adult_description
+        label: Attività adulti - descrizione
+        type: text
+      - name: adult_photo
+        label: Fotografia autentica dello sport degli adulti
+        type: image
+        options:
+          media: immagini
       - name: school_description
         label: Scuola Bocce - descrizione
         type: text
