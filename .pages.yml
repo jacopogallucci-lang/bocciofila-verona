@@ -1,0 +1,65 @@
+# Editor della Bocciofila per Pages CMS
+content:
+  - name: homepage
+    label: Testi e contatti del sito
+    type: file
+    path: content/site.json
+    operations: false
+    fields:
+      - name: hero_kicker
+        label: Sottotitolo in apertura
+        type: string
+      - name: hero_title_line1
+        label: Titolo - riga 1
+        type: string
+      - name: hero_title_line2
+        label: Titolo - riga 2
+        type: string
+      - name: hero_title_highlight
+        label: Titolo - parola evidenziata
+        type: string
+      - name: hero_description
+        label: Testo in apertura
+        type: text
+      - name: about_heading_line1
+        label: Chi siamo - titolo riga 1
+        type: string
+      - name: about_heading_line2
+        label: Chi siamo - titolo riga 2
+        type: string
+      - name: about_paragraph1
+        label: Chi siamo - primo paragrafo
+        type: text
+      - name: about_paragraph2
+        label: Chi siamo - secondo paragrafo
+        type: text
+      - name: school_description
+        label: Scuola Bocce - descrizione
+        type: text
+      - name: school_schedule
+        label: Scuola Bocce - giorni e orari
+        type: string
+      - name: school_note
+        label: Scuola Bocce - nota sugli orari
+        type: text
+      - name: school_where
+        label: Scuola Bocce - luogo
+        type: string
+      - name: school_who
+        label: Scuola Bocce - destinatari
+        type: text
+      - name: contact_description
+        label: Contatti - presentazione
+        type: text
+      - name: sport_address
+        label: Sede sportiva - indirizzo
+        type: text
+      - name: secretariat_address
+        label: Segreteria - indirizzo
+        type: text
+      - name: email
+        label: Email generale del Circolo
+        type: string
+      - name: phone
+        label: Telefono segreteria
+        type: string
