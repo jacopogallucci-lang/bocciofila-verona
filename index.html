@@ -45,7 +45,7 @@ if(typeof data.sport_address==='string' && data.sport_address.trim()){
 for(const key of ['hero_photo','school_photo']){
  const path=data[key],el=document.querySelector('[data-photo="'+key+'"]');
  if(!el||typeof path!=='string'||!path.trim())continue;
- const url=new URL(path,document.baseURI);
+ const url=new URL(path.replace(/^\/+/,''),document.baseURI);
  if(url.origin===location.origin && /\.(png|jpe?g|webp|gif|avif)$/i.test(url.pathname)){
   el.style.backgroundImage='url("'+url.href.replace(/["\\]/g,'')+'")';el.classList.add('has-photo');
  }
