@@ -1,3 +1,10 @@
+media:
+  - name: immagini
+    label: Fotografie della Bocciofila
+    input: media
+    output: /media
+    categories: [image]
+    rename: safe
 # Editor della Bocciofila per Pages CMS
 content:
   - name: homepage
@@ -21,6 +28,11 @@ content:
       - name: hero_description
         label: Testo in apertura
         type: text
+      - name: hero_photo
+        label: Fotografia homepage (facoltativa)
+        type: image
+        options:
+          media: immagini
       - name: about_heading_line1
         label: Chi siamo - titolo riga 1
         type: string
@@ -48,6 +60,11 @@ content:
       - name: school_who
         label: Scuola Bocce - destinatari
         type: text
+      - name: school_photo
+        label: Fotografia Scuola Bocce (facoltativa)
+        type: image
+        options:
+          media: immagini
       - name: contact_description
         label: Contatti - presentazione
         type: text
