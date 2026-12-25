@@ -5,6 +5,13 @@ media:
     output: /media
     categories: [image]
     rename: safe
+  - name: documenti
+    label: Circolari e PDF
+    input: documenti
+    output: /documenti
+    categories: [document]
+    extensions: [pdf]
+    rename: safe
 # Editor della Bocciofila per Pages CMS
 content:
   - name: homepage
@@ -106,6 +113,12 @@ content:
       - name: description
         label: Breve riassunto (anteprima in homepage)
         type: text
+      - name: attachment
+        label: Circolare PDF allegata (facoltativa)
+        type: file
+        options:
+          media: documenti
+          extensions: [pdf]
       - name: published
         label: Pubblicata
         type: boolean
