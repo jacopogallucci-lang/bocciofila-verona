@@ -11,6 +11,7 @@ ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "media"
 OUT.mkdir(exist_ok=True)
 URLS = {
+    "school": "https://www.circoloverona.unicredit.it/Verona/download/Circolari/2026/018%20Bocce%20-%20Scuola%20Bocce%20a%20San%20Michele%20Extra%20a%20Verona.pdf",
     "team": "https://www.circoloverona.unicredit.it/Verona/download/Circolari/2025/016%20Bocce%20-%20Tesseramento%20Anno%202025.pdf",
     "adults": "https://www.circoloverona.unicredit.it/Verona/download/Circolari/2025/063%20Bocce%20-%20Attivit%C3%A0%20Agonistica%20del%20mese%20di%20Aprile%202025.pdf",
     "tocati": "https://www.circoloverona.unicredit.it/Verona/download/Circolari/2025/114%20Bocce%20-%20Bocce%20al%20Tocat%C3%AC%202025%20-%20Aggiornamento.pdf",
@@ -76,6 +77,8 @@ if len(completed)<2:
 
 data_path=ROOT/"content/site.json"
 data=json.loads(data_path.read_text(encoding="utf-8"))
+if "school" in completed and not data.get("school_photo"):
+    data["school_photo"]=completed["school"]
 if "team" in completed and not data.get("hero_photo"):
     data["hero_photo"]=completed["team"]
 if "adults" in completed and not data.get("adult_photo"):
