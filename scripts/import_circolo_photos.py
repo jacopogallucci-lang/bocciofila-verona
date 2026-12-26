@@ -47,9 +47,11 @@ def candidates(pdf):
                 continue
     return sorted(found,key=lambda v:v[0],reverse=True)
 
-def save(image, filename):
+def save(image, filename, rotate_clockwise=False):
     # Image is the original embedded photo, scaled for web delivery.
     image=ImageOps.exif_transpose(image)
+    if rotate_clockwise:
+        image=image.transpose(Image.Transpose.ROTATE_270)
     image.thumbnail((1450,1050),Image.Resampling.LANCZOS)
     path=OUT/filename
     image.save(path,"JPEG",quality=82,optimize=True,progressive=True)
@@ -63,7 +65,7 @@ for key,url in URLS.items():
         if not imgs:
             print("No suitable embedded photograph:",key)
             continue
-        completed[key]=str(save(imgs[0][1],f"circolo-{key}-2025.jpg").relative_to(ROOT))
+        completed[key]=str(save(imgs[0][1],f"circolo-{key}-2025.jpg",rotate_clockwise=(key=="adults")).relative_to(ROOT))
         # Tocatì circular includes a second distinct photo in the same edition.
         if key=="tocati" and len(imgs)>1:
             completed["tocati_2"]=str(save(imgs[1][1],"circolo-tocati-2025-b.jpg").relative_to(ROOT))
