@@ -66,7 +66,7 @@ for key,url in URLS.items():
         if not imgs:
             print("No suitable embedded photograph:",key)
             continue
-        completed[key]=str(save(imgs[0][1],f"circolo-{key}-2025.jpg",rotate_clockwise=(key=="adults")).relative_to(ROOT))
+        completed[key]=str(save(imgs[0][1],f"circolo-{key}-2025.jpg",rotate_clockwise=(key in ("adults","school"))).relative_to(ROOT))
         # Tocatì circular includes a second distinct photo in the same edition.
         if key=="tocati" and len(imgs)>1:
             completed["tocati_2"]=str(save(imgs[1][1],"circolo-tocati-2025-b.jpg").relative_to(ROOT))
